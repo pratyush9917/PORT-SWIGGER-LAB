@@ -29,15 +29,23 @@ Day	Date	Topic	Notes
 PortSwigger labs completed: 1
 
 📂 Repository Structure
+
 .
+
 ├── README.md
+
 ├── day-01/
+
 │   └── README.md        # notes and write-up for each day
+
 ├── writeups/            # longer lab and bug write-ups
+
 ├── notes/               # topic notes (authentication, SQLi, XSS, ...)
+
 └── resources/           # useful links, cheat sheets, tools
+
 ### 🛠️ Tools I'm Using
-Burp Suite (Community)
+Burp Suite (Professional)
 Browser DevTools
 Markdown + Git for documentation
 
