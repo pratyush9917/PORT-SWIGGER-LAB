@@ -1,18 +1,18 @@
-🔐 100 Days of Cybersecurity
+# 🔐 100 Days of Cybersecurity
 
 A public log of my journey into cybersecurity, with a focus on bug bounty and AI security.
 
 I'm learning something new every day for 100 days, and I'll keep the series going until I land a good internship or reach real milestones. Everything here is documented in the open: notes, write-ups, mistakes, and progress.
 
-Status: 🟢 Day 1 / 100
+## Status: 🟢 Day 1 / 100
 
-🎯 Goals
+### 🎯 Goals
 Build a strong foundation in web application security
 Learn practical bug bounty methodology (recon, testing, reporting)
 Explore AI/LLM security: prompt injection, insecure tool use, model abuse
 Build a public portfolio of notes and write-ups that shows consistent work
 Land a security-focused internship
-🧭 Roadmap
+### 🧭 Roadmap
 Phase	Focus	Resources
 1	Web security fundamentals	PortSwigger Web Security Academy
 2	Bug bounty methodology and recon	Public disclosed reports, program write-ups
@@ -21,7 +21,7 @@ Phase	Focus	Resources
 
 The roadmap will change as I learn. I'll note when and why.
 
-📅 Progress Tracker
+### 📅 Progress Tracker
 Day	Date	Topic	Notes
 01	2026-12-14	Authentication: Username enumeration via different responses	Notes
 02			
@@ -36,14 +36,14 @@ PortSwigger labs completed: 1
 ├── writeups/            # longer lab and bug write-ups
 ├── notes/               # topic notes (authentication, SQLi, XSS, ...)
 └── resources/           # useful links, cheat sheets, tools
-🛠️ Tools I'm Using
+### 🛠️ Tools I'm Using
 Burp Suite (Community)
 Browser DevTools
 Markdown + Git for documentation
 
 (I'll add to this list as I go.)
 
-⚖️ Ethics and Scope
+### ⚖️ Ethics and Scope
 
 All testing in this repo is done only on:
 
@@ -52,13 +52,14 @@ Programs and targets where I have explicit permission and stay within the stated
 
 I don't publish exploits against real systems, and I don't copy lab solutions word for word. The notes here are my own understanding of the concepts.
 
-🤝 Feedback
+### 🤝 Feedback
 
 I'm a student and I'll get things wrong. If you spot a mistake or have advice on what to learn next, please open an issue or reach out. I'd really appreciate it.
 
-📬 Connect
+### 📬 Connect
 LinkedIn: https://www.linkedin.com/in/pratyush2807
-GitHub: @pratyush9917
+
+GitHub: https://www.github.com/pratyush9917
 
 Follow along with #100DaysOfCybersecurity.
 
