@@ -23,11 +23,12 @@ The roadmap will change as I learn. I'll note when and why.
 
 ### 📅 Progress Tracker
 Day	Date	Topic	Notes
-01	2026-12-14	Authentication: Username enumeration via different responses	Notes
 
-02	2026-12-15  Authentication: 2FA simple bypass Notes
+01.	2026-12-14	Authentication: Username enumeration via different responses	Notes
 
-03  2026-12-16  Authentication: Password reset broken logic Notes
+02.	2026-12-15  Authentication: 2FA simple bypass Notes
+
+03.  2026-12-16  Authentication: Password reset broken logic Notes
 
 PortSwigger labs completed: 3
 
