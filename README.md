@@ -4,7 +4,7 @@ A public log of my journey into cybersecurity, with a focus on bug bounty and AI
 
 I'm learning something new every day for 100 days, and I'll keep the series going until I land a good internship or reach real milestones. Everything here is documented in the open: notes, write-ups, mistakes, and progress.
 
-## Status: 🟢 Day 1 / 100
+## Status: 🟢 Day 3 / 100
 
 ### 🎯 Goals
 Build a strong foundation in web application security
@@ -24,25 +24,10 @@ The roadmap will change as I learn. I'll note when and why.
 ### 📅 Progress Tracker
 Day	Date	Topic	Notes
 01	2026-12-14	Authentication: Username enumeration via different responses	Notes
-02			
+02	2026-12-15  Authentication: 2FA simple bypass Notes
+03  2026-12-16  Authentication: Password reset broken logic Notes
 
-PortSwigger labs completed: 1
-
-📂 Repository Structure
-
-.
-
-├── README.md
-
-├── day-01/
-
-│   └── README.md        # notes and write-up for each day
-
-├── writeups/            # longer lab and bug write-ups
-
-├── notes/               # topic notes (authentication, SQLi, XSS, ...)
-
-└── resources/           # useful links, cheat sheets, tools
+PortSwigger labs completed: 3
 
 ### 🛠️ Tools I'm Using
 Burp Suite (Professional)
