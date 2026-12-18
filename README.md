@@ -4,7 +4,7 @@ A public log of my journey into cybersecurity, with a focus on **bug bounty** an
 
 I'm learning something new every day for 100 days, and I'll keep the series going until I land a good internship or reach real milestones. Everything here is documented in the open: notes, write-ups, mistakes, and progress.
 
-## Status: 🟢 Day 4 / 100
+## Status: 🟢 Day 5 / 100
 
 ## 🎯 Goals
 
@@ -33,8 +33,9 @@ The roadmap will change as I learn. I'll note when and why.
 | 02 | 2026-12-15 | Authentication: 2FA simple bypass | [Notes](./Authentication/Lab_2/) |
 | 03 | 2026-12-16 | Authentication: Password reset broken logic | [Notes](./Authentication/Lab_3/) |
 | 04 | 2026-12-17 | Authentication: Username enumeration via subtly different responses | [Notes](./Authentication/Lab_4/) |
+| 05 | 2026-12-18 | Authentication: Username enumeration via response timing | [Notes](./Authentication/Lab_5/) |
 
-**PortSwigger labs completed:** 4
+**PortSwigger labs completed:** 5
 
 ## 📂 Repository Structure
 
@@ -43,13 +44,15 @@ The roadmap will change as I learn. I'll note when and why.
 ├── README.md
 └── Authentication/
     ├── Lab_1/
-    │   └── Username enumeration via different response
+    │   └── Username enumeration via different response.md
     ├── Lab_2/
-    │   └── 2FA simple bypass
+    │   └── 2FA simple bypass.md
     ├── Lab_3/
     │   └── Password reset broken logic.md
-    └── Lab_4/
-        └── Username enumeration via subtly different responses.md
+    ├── Lab_4/
+    │   └── Username enumeration via subtly different responses.md
+    └── Lab_5/
+        └── Username enumeration via response timing.md
 ```
 
 Each topic gets its own folder, and each lab gets a numbered subfolder with my notes and screenshots.
