@@ -4,7 +4,7 @@ A public log of my journey into cybersecurity, with a focus on **bug bounty** an
 
 I'm learning something new every day for 100 days, and I'll keep the series going until I land a good internship or reach real milestones. Everything here is documented in the open: notes, write-ups, mistakes, and progress.
 
-## Status: 🟢 Day 6 / 100
+## Status: 🟢 Day 7 / 100
 
 ## 🎯 Goals
 
@@ -35,8 +35,9 @@ The roadmap will change as I learn. I'll note when and why.
 | 04 | 2026-12-17 | Authentication: Username enumeration via subtly different responses | [Notes](./Authentication/Lab_4/) |
 | 05 | 2026-12-18 | Authentication: Username enumeration via response timing | [Notes](./Authentication/Lab_5/) |
 | 06 | 2026-12-19 | Authentication: Broken brute-force protection, IP block | [Notes](./Authentication/Lab_6/) |
+| 07 | 2026-12-20 | Authentication: Username enumeration via account lock | [Notes](./Authentication/Lab_7/) |
 
-**PortSwigger labs completed:** 6
+**PortSwigger labs completed:** 7
 
 ## 📂 Repository Structure
 
@@ -54,8 +55,10 @@ The roadmap will change as I learn. I'll note when and why.
     │   └── Username enumeration via subtly different responses.md
     ├── Lab_5/
     │   └── Username enumeration via response timing.md
-    └── Lab_6/
-        └── Broken brute-force protection, IP block.md
+    ├── Lab_6/
+    │   └── Broken brute-force protection, IP block.md
+    └── Lab_7/
+        └── Username enumeration via account lock.md
 ```
 
 Each topic gets its own folder, and each lab gets a numbered subfolder with my notes and screenshots.
