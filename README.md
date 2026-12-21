@@ -4,7 +4,7 @@ A public log of my journey into cybersecurity, with a focus on **bug bounty** an
 
 I'm learning something new every day for 100 days, and I'll keep the series going until I land a good internship or reach real milestones. Everything here is documented in the open: notes, write-ups, mistakes, and progress.
 
-## Status: 🟢 Day 7 / 100
+## Status: 🟢 Day 8 / 100
 
 ## 🎯 Goals
 
@@ -29,39 +29,36 @@ The roadmap will change as I learn. I'll note when and why.
 
 | Day | Date | Topic | Notes |
 |-----|------|-------|-------|
-| 01 | 2026-12-14 | Authentication: Username enumeration via different responses | [Notes](./Authentication/Lab_1/) |
-| 02 | 2026-12-15 | Authentication: 2FA simple bypass | [Notes](./Authentication/Lab_2/) |
-| 03 | 2026-12-16 | Authentication: Password reset broken logic | [Notes](./Authentication/Lab_3/) |
-| 04 | 2026-12-17 | Authentication: Username enumeration via subtly different responses | [Notes](./Authentication/Lab_4/) |
-| 05 | 2026-12-18 | Authentication: Username enumeration via response timing | [Notes](./Authentication/Lab_5/) |
-| 06 | 2026-12-19 | Authentication: Broken brute-force protection, IP block | [Notes](./Authentication/Lab_6/) |
-| 07 | 2026-12-20 | Authentication: Username enumeration via account lock | [Notes](./Authentication/Lab_7/) |
+| 01 | 2026-12-14 | Authentication: Username enumeration via different responses | [Notes](./Week%201/Lab_1/) |
+| 02 | 2026-12-15 | Authentication: 2FA simple bypass | [Notes](./Week%201/Lab_2/) |
+| 03 | 2026-12-16 | Authentication: Password reset broken logic | [Notes](./Week%201/Lab_3/) |
+| 04 | 2026-12-17 | Authentication: Username enumeration via subtly different responses | [Notes](./Week%201/Lab_4/) |
+| 05 | 2026-12-18 | Authentication: Username enumeration via response timing | [Notes](./Week%201/Lab_5/) |
+| 06 | 2026-12-19 | Authentication: Broken brute-force protection, IP block | [Notes](./Week%201/Lab_6/) |
+| 07 | 2026-12-20 | Authentication: Username enumeration via account lock | [Notes](./Week%201/Lab_7/) |
+| 08 | 2026-12-21 | Authentication: 2FA broken logic | [Notes](./Week%202/Lab_8/) |
 
-**PortSwigger labs completed:** 7
+**PortSwigger labs completed:** 8
 
 ## 📂 Repository Structure
 
 ```
 .
 ├── README.md
-└── Authentication/
-    ├── Lab_1/
-    │   └── Username enumeration via different response.md
-    ├── Lab_2/
-    │   └── 2FA simple bypass.md
-    ├── Lab_3/
-    │   └── Password reset broken logic.md
-    ├── Lab_4/
-    │   └── Username enumeration via subtly different responses.md
-    ├── Lab_5/
-    │   └── Username enumeration via response timing.md
-    ├── Lab_6/
-    │   └── Broken brute-force protection, IP block.md
-    └── Lab_7/
-        └── Username enumeration via account lock.md
+├── Week 1/
+│   ├── Lab_1/   Username enumeration via different responses
+│   ├── Lab_2/   2FA simple bypass
+│   ├── Lab_3/   Password reset broken logic
+│   ├── Lab_4/   Username enumeration via subtly different responses
+│   ├── Lab_5/   Username enumeration via response timing
+│   ├── Lab_6/   Broken brute-force protection, IP block
+│   └── Lab_7/   Username enumeration via account lock
+└── Week 2/
+    └── Lab_8/
+        └── 2FA Broken Logic.md
 ```
 
-Each topic gets its own folder, and each lab gets a numbered subfolder with my notes and screenshots.
+Labs are grouped by week, and each lab gets a numbered subfolder with my notes and screenshots.
 
 ## 🛠️ Tools I'm Using
 
