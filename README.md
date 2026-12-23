@@ -4,7 +4,7 @@ A public log of my journey into cybersecurity, with a focus on **bug bounty** an
 
 I'm learning something new every day for 100 days, and I'll keep the series going until I land a good internship or reach real milestones. Everything here is documented in the open: notes, write-ups, mistakes, and progress.
 
-## Status: 🟢 Day 8 / 100
+## Status: 🟢 Day 9 / 100
 
 ## 🎯 Goals
 
@@ -37,8 +37,9 @@ The roadmap will change as I learn. I'll note when and why.
 | 06 | 2026-12-19 | Authentication: Broken brute-force protection, IP block | [Notes](./Week%201/Lab_6/) |
 | 07 | 2026-12-20 | Authentication: Username enumeration via account lock | [Notes](./Week%201/Lab_7/) |
 | 08 | 2026-12-21 | Authentication: 2FA broken logic | [Notes](./Week%202/Lab_8/) |
+| 09 | 2026-12-22 | Authentication: Brute-forcing a stay-logged-in cookie | [Notes](./Week%202/Lab_9/) |
 
-**PortSwigger labs completed:** 8
+**PortSwigger labs completed:** 9
 
 ## 📂 Repository Structure
 
@@ -54,8 +55,9 @@ The roadmap will change as I learn. I'll note when and why.
 │   ├── Lab_6/   Broken brute-force protection, IP block
 │   └── Lab_7/   Username enumeration via account lock
 └── Week 2/
-    └── Lab_8/
-        └── 2FA Broken Logic.md
+    ├── Lab_8/
+    │   └── 2FA Broken Logic.md
+    └── Lab_9/   Brute-forcing a stay-logged-in cookie
 ```
 
 Labs are grouped by week, and each lab gets a numbered subfolder with my notes and screenshots.
