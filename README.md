@@ -4,7 +4,7 @@ A public log of my journey into cybersecurity, with a focus on **bug bounty** an
 
 I'm learning something new every day for 100 days, and I'll keep the series going until I land a good internship or reach real milestones. Everything here is documented in the open: notes, write-ups, mistakes, and progress.
 
-## Status: 🟢 Day 13 / 100
+## Status: 🟢 Day 14 / 100
 
 ## 🎯 Goals
 
@@ -42,8 +42,9 @@ The roadmap will change as I learn. I'll note when and why.
 | 11 | 2026-12-24 | Authentication: Password reset poisoning via middleware | [Notes](./Week%202/Lab_11/) |
 | 12 | 2026-12-25 | Authentication: Password brute-force via password change | [Notes](./Week%202/Lab_12/) |
 | 13 | 2026-12-26 | Authentication: Broken brute-force protection, multiple credentials per request | [Notes](./Week%202/Lab_13/) |
+| 14 | 2026-12-27 | Business logic: Excessive trust in client-side controls | [Notes](./Week%202/Lab_14/) |
 
-**PortSwigger labs completed:** 13
+**PortSwigger labs completed:** 14
 
 ## 📂 Repository Structure
 
@@ -59,12 +60,14 @@ The roadmap will change as I learn. I'll note when and why.
 │   ├── Lab_6/   Broken brute-force protection, IP block
 │   └── Lab_7/   Username enumeration via account lock
 └── Week 2/
-    ├── Lab_8/   2FA Broken Logic
+    ├── Lab_8/
+    │   └── 2FA Broken Logic.md
     ├── Lab_9/   Brute-forcing a stay-logged-in cookie
     ├── Lab_10/  Offline password cracking
     ├── Lab_11/  Password reset poisoning via middleware
     ├── Lab_12/  Password brute-force via password change
-    └── Lab_13/  Broken brute-force protection, multiple credentials per request
+    ├── Lab_13/  Broken brute-force protection, multiple credentials per request
+    └── Lab_14/  Excessive trust in client-side controls
 ```
 
 Labs are grouped by week, and each lab gets a numbered subfolder with my notes and screenshots.
