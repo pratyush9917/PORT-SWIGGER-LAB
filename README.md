@@ -4,7 +4,7 @@ A public log of my journey into cybersecurity, with a focus on **bug bounty** an
 
 I'm learning something new every day for 100 days, and I'll keep the series going until I land a good internship or reach real milestones. Everything here is documented in the open: notes, write-ups, mistakes, and progress.
 
-## Status: 🟢 Day 14 / 100
+## Status: 🟢 Day 15 / 100
 
 ## 🎯 Goals
 
@@ -43,8 +43,9 @@ The roadmap will change as I learn. I'll note when and why.
 | 12 | 2026-12-25 | Authentication: Password brute-force via password change | [Notes](./Week%202/Lab_12/) |
 | 13 | 2026-12-26 | Authentication: Broken brute-force protection, multiple credentials per request | [Notes](./Week%202/Lab_13/) |
 | 14 | 2026-12-27 | Business logic: Excessive trust in client-side controls | [Notes](./Week%202/Lab_14/) |
+| 15 | 2026-12-29 | Business logic: High-level logic vulnerability | [Notes](./Week%203/Lab_15/) |
 
-**PortSwigger labs completed:** 14
+**PortSwigger labs completed:** 15
 
 ## 📂 Repository Structure
 
@@ -59,15 +60,16 @@ The roadmap will change as I learn. I'll note when and why.
 │   ├── Lab_5/   Username enumeration via response timing
 │   ├── Lab_6/   Broken brute-force protection, IP block
 │   └── Lab_7/   Username enumeration via account lock
-└── Week 2/
-    ├── Lab_8/
-    │   └── 2FA Broken Logic.md
-    ├── Lab_9/   Brute-forcing a stay-logged-in cookie
-    ├── Lab_10/  Offline password cracking
-    ├── Lab_11/  Password reset poisoning via middleware
-    ├── Lab_12/  Password brute-force via password change
-    ├── Lab_13/  Broken brute-force protection, multiple credentials per request
-    └── Lab_14/  Excessive trust in client-side controls
+├── Week 2/
+│   ├── Lab_8/   2FA broken logic
+│   ├── Lab_9/   Brute-forcing a stay-logged-in cookie
+│   ├── Lab_10/  Offline password cracking
+│   ├── Lab_11/  Password reset poisoning via middleware
+│   ├── Lab_12/  Password brute-force via password change
+│   ├── Lab_13/  Broken brute-force protection, multiple credentials per request
+│   └── Lab_14/  Excessive trust in client-side controls
+└── Week 3/
+    └── Lab_15/  High-level logic vulnerability
 ```
 
 Labs are grouped by week, and each lab gets a numbered subfolder with my notes and screenshots.
