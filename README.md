@@ -4,7 +4,7 @@ A public log of my journey into cybersecurity, with a focus on **bug bounty** an
 
 I'm learning something new every day for 100 days, and I'll keep the series going until I land a good internship or reach real milestones. Everything here is documented in the open: notes, write-ups, mistakes, and progress.
 
-## Status: 🟢 Day 17 / 100
+## Status: 🟢 Day 18 / 100
 
 ## 🎯 Goals
 
@@ -45,9 +45,10 @@ The roadmap will change as I learn. I'll note when and why.
 | 14 | 2026-12-27 | Business logic: Excessive trust in client-side controls | [Notes](./Week%202/Lab_14/) |
 | 15 | 2026-12-28 | Business logic: High-level logic vulnerability | [Notes](./Week%203/Lab_15/) |
 | 16 | 2026-12-30 | Business logic: Inconsistent security controls | [Notes](./Week%203/Lab_16/) |
-| 17 | 2027-01-01 | Business logic: Flawed enforcement of business rules | [Notes](./Week%203/Lab_17/) |
+| 17 | 2026-12-31 | Business logic: Flawed enforcement of business rules | [Notes](./Week%203/Lab_17/) |
+| 18 | 2027-01-01 | Business logic: Low-level logic flaw | [Notes](./Week%203/Lab_18/) |
 
-**PortSwigger labs completed:** 17
+**PortSwigger labs completed:** 18
 
 ## 📂 Repository Structure
 
@@ -73,7 +74,8 @@ The roadmap will change as I learn. I'll note when and why.
 └── Week 3/
     ├── Lab_15/  High-level logic vulnerability
     ├── Lab_16/  Inconsistent security controls
-    └── Lab_17/  Flawed enforcement of business rules
+    ├── Lab_17/  Flawed enforcement of business rules
+    └── Lab_18/  Low-level logic flaw
 ```
 
 Labs are grouped by week, and each lab gets a numbered subfolder with my notes and screenshots.
